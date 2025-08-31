@@ -1,0 +1,7 @@
+{
+  "name": "동행매니저 (Companion Manager)",
+  "description": "A web application for companion managers to easily manage patient schedules, information, and communication using smart tools.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

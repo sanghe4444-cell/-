@@ -1,0 +1,24 @@
+{
+  "name": "동행매니저",
+  "short_name": "동행매니저",
+  "description": "A web application for companion managers to easily manage patient schedules, information, and communication using smart tools.",
+  "start_url": "/",
+  "scope": "/",
+  "display_override": ["standalone", "fullscreen"],
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f8fafc",
+  "theme_color": "#f8fafc",
+  "icons": [
+    {
+      "src": "https://i.imgur.com/Ozt6dI5.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://i.imgur.com/k4f7K0A.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}
